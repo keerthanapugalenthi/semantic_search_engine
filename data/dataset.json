@@ -1,0 +1,154 @@
+[
+  {
+    "question": "What is artificial intelligence?",
+    "answer": "Artificial intelligence (AI) is the field of computer science that builds systems able to perform tasks that normally need human intelligence, such as understanding language, recognizing images, making decisions and solving problems."
+  },
+  {
+    "question": "What is machine learning?",
+    "answer": "Machine learning is a branch of AI where computers learn patterns from data instead of being explicitly programmed with rules. The model improves its predictions as it sees more examples."
+  },
+  {
+    "question": "What is deep learning?",
+    "answer": "Deep learning is a type of machine learning that uses neural networks with many layers. These deep networks can learn complex patterns in images, audio and text, and power most modern AI systems."
+  },
+  {
+    "question": "What is a neural network?",
+    "answer": "A neural network is a model made of connected layers of simple units called neurons. Each neuron combines its inputs using weights, and the network learns by adjusting those weights during training."
+  },
+  {
+    "question": "What is supervised learning?",
+    "answer": "Supervised learning trains a model on labeled examples, where each input comes with the correct answer. Typical tasks are classification, such as spam detection, and regression, such as predicting house prices."
+  },
+  {
+    "question": "What is unsupervised learning?",
+    "answer": "Unsupervised learning finds structure in data that has no labels. Common examples are clustering customers into groups and reducing the number of dimensions in a dataset."
+  },
+  {
+    "question": "What is reinforcement learning?",
+    "answer": "Reinforcement learning trains an agent to make decisions by trial and error. The agent receives rewards or penalties for its actions and learns a strategy that maximizes total reward over time."
+  },
+  {
+    "question": "What is overfitting and how can it be prevented?",
+    "answer": "Overfitting happens when a model memorizes the training data and performs poorly on new data. It can be reduced by using more data, simpler models, regularization, dropout, early stopping and cross-validation."
+  },
+  {
+    "question": "What is gradient descent?",
+    "answer": "Gradient descent is an optimization algorithm that trains models by repeatedly adjusting parameters in the direction that reduces the loss. The size of each step is controlled by the learning rate."
+  },
+  {
+    "question": "What is the difference between precision and recall?",
+    "answer": "Precision is the share of predicted positives that are truly positive, while recall is the share of actual positives that the model finds. Precision penalizes false alarms and recall penalizes missed cases."
+  },
+  {
+    "question": "Why do we split data into training, validation and test sets?",
+    "answer": "The training set is used to fit the model, the validation set is used to tune settings, and the test set gives a final, unbiased estimate of performance on unseen data. Splitting stops us from fooling ourselves about how good the model really is."
+  },
+  {
+    "question": "What is natural language processing?",
+    "answer": "Natural language processing (NLP) is the area of AI that lets computers read, understand and generate human language. It covers tasks such as translation, sentiment analysis, summarization and question answering."
+  },
+  {
+    "question": "What is tokenization?",
+    "answer": "Tokenization splits text into smaller pieces called tokens, such as words, subwords or characters. Language models work on tokens and convert them to numbers before processing."
+  },
+  {
+    "question": "What are word embeddings?",
+    "answer": "Word embeddings are dense numeric vectors that represent the meaning of words so that words with similar meanings have similar vectors. Sentence embeddings extend this idea to whole sentences and paragraphs."
+  },
+  {
+    "question": "What is cosine similarity?",
+    "answer": "Cosine similarity measures how similar two vectors are by computing the cosine of the angle between them. Values range from -1 to 1, and a higher value means the vectors point in a more similar direction."
+  },
+  {
+    "question": "What is semantic search?",
+    "answer": "Semantic search finds results based on the meaning of a query rather than exact word matches. It converts the query and documents into embeddings and returns the documents whose vectors are closest to the query vector."
+  },
+  {
+    "question": "What is the difference between keyword search and semantic search?",
+    "answer": "Keyword search looks for documents that share the same words as the query, while semantic search compares meaning using embeddings. Semantic search can match different wording, but keyword search is simpler and better for exact terms."
+  },
+  {
+    "question": "What is a vector database?",
+    "answer": "A vector database stores embeddings and quickly finds the nearest ones to a query vector using indexes for approximate nearest neighbor search. Examples include ChromaDB, Pinecone, FAISS and Weaviate."
+  },
+  {
+    "question": "What is the transformer architecture?",
+    "answer": "The transformer is a neural network design built around the attention mechanism, which lets the model weigh how relevant each word is to every other word in a sentence. Transformers power models such as BERT and GPT."
+  },
+  {
+    "question": "What is a large language model?",
+    "answer": "A large language model (LLM) is a very large transformer trained on huge amounts of text to predict the next token. This training lets it write text, answer questions, translate and generate code."
+  },
+  {
+    "question": "What is prompt engineering?",
+    "answer": "Prompt engineering is the practice of writing clear instructions, context and examples for a language model to get better and more reliable responses. Good prompts specify the task, the format and any constraints."
+  },
+  {
+    "question": "What is Retrieval-Augmented Generation (RAG)?",
+    "answer": "RAG combines search with text generation. The system retrieves relevant documents, often using semantic search, and gives them to a language model so its answer is grounded in real, up-to-date information."
+  },
+  {
+    "question": "What is a hallucination in AI?",
+    "answer": "A hallucination is when a language model produces text that sounds confident but is false or made up. Providing source documents, as in RAG, and verifying outputs helps reduce hallucinations."
+  },
+  {
+    "question": "What is fine-tuning a model?",
+    "answer": "Fine-tuning continues training a pretrained model on a smaller, task-specific dataset so that it adapts to a new domain or style. It needs far less data and compute than training from scratch."
+  },
+  {
+    "question": "What is a pretrained model?",
+    "answer": "A pretrained model is a model that has already been trained on a large dataset and can be reused directly or adapted to a new task. Using one saves time, data and computing cost."
+  },
+  {
+    "question": "Why is a GPU better than a CPU for training AI models?",
+    "answer": "A GPU has thousands of small cores that perform many calculations in parallel, which suits the matrix math used in neural networks. A CPU has fewer, more general-purpose cores and is slower for this kind of work."
+  },
+  {
+    "question": "What is Python and why is it popular for AI?",
+    "answer": "Python is a readable, beginner-friendly programming language. It is popular for AI because it has a huge ecosystem of libraries such as NumPy, pandas, scikit-learn, PyTorch and TensorFlow, and a large community."
+  },
+  {
+    "question": "What is NumPy?",
+    "answer": "NumPy is a Python library for fast numerical computing. It provides the n-dimensional array and functions for math, linear algebra and statistics, and it is the foundation of most scientific Python libraries."
+  },
+  {
+    "question": "What is pandas used for?",
+    "answer": "pandas is a Python library for working with tabular data. Its DataFrame object makes it easy to load, clean, filter, group and analyze data from CSV files, Excel sheets and databases."
+  },
+  {
+    "question": "What is scikit-learn?",
+    "answer": "scikit-learn is a Python library of classic machine learning algorithms such as linear regression, decision trees and k-means. It offers a consistent API for training models, preprocessing data and evaluating results."
+  },
+  {
+    "question": "What is PyTorch?",
+    "answer": "PyTorch is an open-source deep learning framework for Python. It provides tensors, automatic differentiation and GPU support, and is widely used for research and for building neural networks."
+  },
+  {
+    "question": "What is a virtual environment in Python?",
+    "answer": "A virtual environment is an isolated Python setup with its own installed packages. It prevents version conflicts between projects. You can create one with python -m venv and activate it before installing packages."
+  },
+  {
+    "question": "What is pip?",
+    "answer": "pip is Python's package installer. It downloads and installs libraries from the Python Package Index (PyPI), for example with the command pip install numpy, and can install everything listed in a requirements.txt file."
+  },
+  {
+    "question": "What is the difference between a list and a tuple in Python?",
+    "answer": "A list is mutable, so you can add, remove or change its items, while a tuple is immutable and cannot be changed after it is created. Tuples are often used for fixed collections of values."
+  },
+  {
+    "question": "What is a dictionary in Python?",
+    "answer": "A dictionary is a built-in data type that stores key-value pairs. You look up a value by its key, for example student['name'], and lookups are very fast."
+  },
+  {
+    "question": "What is a list comprehension in Python?",
+    "answer": "A list comprehension is a short syntax for building a new list from an existing sequence in one line, for example [x * 2 for x in numbers if x > 0]. It is usually more concise than a for loop."
+  },
+  {
+    "question": "How do you handle errors in Python?",
+    "answer": "Python handles errors with try and except blocks. Code that might fail goes in the try block, and the except block catches the exception so the program can respond gracefully instead of crashing."
+  },
+  {
+    "question": "How do you read and write JSON files in Python?",
+    "answer": "Use the built-in json module. json.load() reads a JSON file into Python objects such as lists and dictionaries, and json.dump() writes Python objects back to a file."
+  }
+]
