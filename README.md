@@ -1,6 +1,6 @@
-# Semantic Search Engine — Embeddings & Semantic Search
+# Semantic Search Engine - Embeddings & Semantic Search
 
-**PromptForge Virtual Internship — Week 2**
+**PromptForge Virtual Internship - Week 2**
 
 A small command-line search engine over an AI & Python FAQ. It lets you search in two ways and compare them:
 
